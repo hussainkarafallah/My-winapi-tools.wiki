@@ -8,13 +8,13 @@ As requested, the main goal of this tool was to manage to understand windows API
 
 [What does our form consist of?](https://github.com/hussainkarafallah/My-winapi-tools/wiki/What-does-our-form-consist-of%3F)
 
-[Hotkey Mananger](https://github.com/hussainkarafallah/WinApi-Form/wiki/HotKey-Manager)
+[Hotkey Mananger](https://github.com/hussainkarafallah/My-winapi-tools/wiki/HotKey-Manager)
 
-[Keylogger and Keyboard hook](https://github.com/hussainkarafallah/WinApi-Form/wiki/KeyLogger-and-KeyboardHook)
+[Keylogger and Keyboard hook](https://github.com/hussainkarafallah/My-winapi-tools/wiki/KeyLogger-and-KeyboardHook)
 
 [Notes about the form code](https://github.com/hussainkarafallah/My-winapi-tools/wiki/Notes-about-form)
 
-[Sending messages to another windows application](https://github.com/hussainkarafallah/WinApi-Form/wiki/Sending-messages)
+[Sending messages to another windows application](https://github.com/hussainkarafallah/My-winapi-tools/wiki/Sending-messages)
 
 
 
